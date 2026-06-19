@@ -1,0 +1,1 @@
+export { default } from "../../employee/contracts/page"
